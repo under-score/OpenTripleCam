@@ -60,12 +60,16 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    NavigationLink("Donation") { DonationView() }
+                }
+
+                Section {
                     // The link opens Safari, which would end the transmission.
                     if let url = URL(string: "https://ndi.video") {
                         Link("ndi.video", destination: url).disabled(model.transmitting.contains(true))
                     }
                 } header: {
-                    Text("About NDI")
+                    Text("About NDI®")
                 } footer: {
                     Text("NDI® is a registered trademark of Vizrt NDI AB. OpenTripleCam is not connected with Vizrt. The link is locked while a stream is on, because opening Safari would stop it.")
                 }
@@ -82,5 +86,39 @@ struct SettingsView: View {
                 }
             }
         }
+    }
+}
+
+/// Opened from the settings. The links lead to pages that explain how to donate.
+struct DonationView: View {
+    @EnvironmentObject private var model: AppModel
+
+    private static let pages = [
+        ("Zachäuskirche Gröbenzell", "https://www.zachaeuskirche.de/hilfe-finden-und-helfen/freundeskreis-matema"),
+        ("Hochschulseelsorge Hof", "https://hochschulseelsorge-hof.de/page-00002/andy-fuerch-projekt/page/"),
+        ("Berliner Missionswerk, for the hospital", "https://www.berliner-missionswerk.de/projekte-spenden/afrika/tansania-hospital-matema")
+    ]
+
+    // A link opens Safari. In the background iOS would stop the cameras and with them the streams.
+    private var isBusy: Bool { model.transmitting.contains(true) }
+
+    var body: some View {
+        Form {
+            Section("Andi Fürch Houses, Matema, Tanzania") {
+                Text("The Andi Fürch Houses are homes for the staff of the hospital in Matema on Lake Nyasa. Donations to the project have also paid for a children's ward and an intensive care unit there.")
+            }
+            Section {
+                ForEach(DonationView.pages, id: \.0) { page in
+                    if let url = URL(string: page.1) { Link(page.0, destination: url).disabled(isBusy) }
+                }
+            } header: {
+                Text("How to donate")
+            } footer: {
+                Text(isBusy ? "The links open Safari and are locked while a stream is on."
+                            : "The links open Safari. The account for donations is given on each page.")
+            }
+        }
+        .navigationTitle("Donation")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

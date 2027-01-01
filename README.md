@@ -56,6 +56,18 @@ With a free Apple ID the app runs for 7 days, then press Run again. If Xcode rep
 * No app can block the Home gesture or the side button. Leaving the app stops the streams, because iOS switches the cameras off. To keep the app in front, use Guided Access: Settings, Accessibility, Guided Access.
 * Several cameras, and full NDI in particular, heat the device and drain the battery. Use a charger. If the device gets too hot, choose 720p or 25 pictures per second, or send fewer streams.
 
+## Donation
+
+If OpenTripleCam is useful to you, please consider a donation to the Andi Fürch Houses. They are homes for the staff of the hospital in Matema on Lake Nyasa, Tanzania. Donations to the project have also paid for a children's ward and an intensive care unit there.
+
+These pages explain how to donate:
+
+* [Zachäuskirche Gröbenzell](https://www.zachaeuskirche.de/hilfe-finden-und-helfen/freundeskreis-matema)
+* [Hochschulseelsorge Hof](https://hochschulseelsorge-hof.de/page-00002/andy-fuerch-projekt/page/)
+* [Berliner Missionswerk](https://www.berliner-missionswerk.de/projekte-spenden/afrika/tansania-hospital-matema) (for the hospital)
+
+The same links are in the app under Settings, Donation.
+
 ## License
 
 Copyright (c) 2026-2027 under-score. The source code is licensed under the PolyForm Noncommercial License 1.0.0, see [LICENSE.txt](LICENSE.txt). Commercial use needs permission.
