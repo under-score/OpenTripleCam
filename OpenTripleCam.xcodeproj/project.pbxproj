@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BB3A8E59F9FB849FF085EC9 /* NDIBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 3801D5CCE9D2261DD33BE720 /* NDIBridge.m */; };
+		0F306A38FA38901479A46D8F /* AppIcon76x76@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = CDC8C20D680ABF14F0464D3E /* AppIcon76x76@2x~ipad.png */; };
+		0F5603843ECEB46AF65A637E /* OpenTripleCamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52CA0BB71DE518242B39384D /* OpenTripleCamApp.swift */; };
+		0F5FC4130D7CE4FB3C333841 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E129354867D9BC98C6797F8 /* ContentView.swift */; };
+		157F41FC22457F9A55459A35 /* OpenTripleCamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52CA0BB71DE518242B39384D /* OpenTripleCamApp.swift */; };
+		203DE0CA2C75993C720844B2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3718428DF48C378CA210FCD5 /* SettingsView.swift */; };
+		3A0C0757D9D43C858D8CE4DD /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1553BC212364062849641FB2 /* Settings.swift */; };
+		47F7BEAA628C0DA6C575E2FE /* CaptureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4809745BF83F224EBC763905 /* CaptureEngine.swift */; };
+		56FFC0C2E3DB70BB4585CA27 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E129354867D9BC98C6797F8 /* ContentView.swift */; };
+		58BC01126E0F2E2E99B421BF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3718428DF48C378CA210FCD5 /* SettingsView.swift */; };
+		59803E5A80BB40FA2FDABA61 /* NDIBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 3801D5CCE9D2261DD33BE720 /* NDIBridge.m */; };
+		67D9F850EC9B93CAFE809D50 /* AppIcon60x60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 553A69E94C5AFAB593D95869 /* AppIcon60x60@3x.png */; };
+		75E8ABB31AC35C5CEE4B80BB /* AppIcon76x76@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = CDC8C20D680ABF14F0464D3E /* AppIcon76x76@2x~ipad.png */; };
+		78C4D48F065534F957564501 /* StreamChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2ECC399ACF4EA3FD091CF14 /* StreamChannel.swift */; };
+		8203F1CA47BBF642A462FD98 /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B6A5E23035F0E8FACFE7050 /* AppIcon60x60@2x.png */; };
+		8D264B0D83B7C3F6E93BA3CB /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4B6A5E23035F0E8FACFE7050 /* AppIcon60x60@2x.png */; };
+		A5A8F4307FE05DE640BC0592 /* LockController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112C54A410FFEEA1D177EC03 /* LockController.swift */; };
+		AD777942954FD1AE4314985D /* StreamChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2ECC399ACF4EA3FD091CF14 /* StreamChannel.swift */; };
+		B32E6AB3EB5A1C52C074C466 /* AppIcon83.5x83.5@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C4E5F5739C3F0E0146E2609 /* AppIcon83.5x83.5@2x~ipad.png */; };
+		BC98D456651B1C3242B745B4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B01CA8EACD11E622CEA12D /* AppModel.swift */; };
+		BEFFD33BC76C0411CEC80619 /* CaptureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4809745BF83F224EBC763905 /* CaptureEngine.swift */; };
+		C47F4D57834FD651286D3B0A /* LockController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112C54A410FFEEA1D177EC03 /* LockController.swift */; };
+		C9B059AB96B16431ED634DDC /* AppIcon60x60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 553A69E94C5AFAB593D95869 /* AppIcon60x60@3x.png */; };
+		D17BFC11A1AA6FA00B15748E /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1553BC212364062849641FB2 /* Settings.swift */; };
+		E9FC58B0E5E5C7A11E6978AC /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49B01CA8EACD11E622CEA12D /* AppModel.swift */; };
+		F65869EEAB382CEB6614FDE4 /* AppIcon83.5x83.5@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 6C4E5F5739C3F0E0146E2609 /* AppIcon83.5x83.5@2x~ipad.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		112C54A410FFEEA1D177EC03 /* LockController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockController.swift; sourceTree = "<group>"; };
+		1553BC212364062849641FB2 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		308D6C549F716319CDAE298B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		3718428DF48C378CA210FCD5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3801D5CCE9D2261DD33BE720 /* NDIBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NDIBridge.m; sourceTree = "<group>"; };
+		412B58FC86703BB70343A165 /* OpenTripleCam Full.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OpenTripleCam Full.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4809745BF83F224EBC763905 /* CaptureEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureEngine.swift; sourceTree = "<group>"; };
+		49B01CA8EACD11E622CEA12D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		4B6A5E23035F0E8FACFE7050 /* AppIcon60x60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@2x.png"; sourceTree = "<group>"; };
+		527F1F5D8F0C939C7243AEBF /* OpenTripleCam HX.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OpenTripleCam HX.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		52CA0BB71DE518242B39384D /* OpenTripleCamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenTripleCamApp.swift; sourceTree = "<group>"; };
+		553A69E94C5AFAB593D95869 /* AppIcon60x60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@3x.png"; sourceTree = "<group>"; };
+		6C4E5F5739C3F0E0146E2609 /* AppIcon83.5x83.5@2x~ipad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon83.5x83.5@2x~ipad.png"; sourceTree = "<group>"; };
+		6F363CB5BF46338C1659EF90 /* AnnexB.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AnnexB.h; sourceTree = "<group>"; };
+		7EC178162147FFE780A8C4E1 /* OpenTripleCam-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "OpenTripleCam-Bridging-Header.h"; sourceTree = "<group>"; };
+		9E129354867D9BC98C6797F8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B2ECC399ACF4EA3FD091CF14 /* StreamChannel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamChannel.swift; sourceTree = "<group>"; };
+		CDC8C20D680ABF14F0464D3E /* AppIcon76x76@2x~ipad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon76x76@2x~ipad.png"; sourceTree = "<group>"; };
+		D5BA288BF59254A4CB4103D1 /* NDIBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NDIBridge.h; sourceTree = "<group>"; };
+		FE8A98975CAC9719E71B23A8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		603F00DDE427D66E85A6E2B5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C2E1DB95196FE8F15CE814 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		31607F19A18F886E041A0A22 /* OpenTripleCam */ = {
+			isa = PBXGroup;
+			children = (
+				52CA0BB71DE518242B39384D /* OpenTripleCamApp.swift */,
+				9E129354867D9BC98C6797F8 /* ContentView.swift */,
+				3718428DF48C378CA210FCD5 /* SettingsView.swift */,
+				49B01CA8EACD11E622CEA12D /* AppModel.swift */,
+				112C54A410FFEEA1D177EC03 /* LockController.swift */,
+				4809745BF83F224EBC763905 /* CaptureEngine.swift */,
+				B2ECC399ACF4EA3FD091CF14 /* StreamChannel.swift */,
+				1553BC212364062849641FB2 /* Settings.swift */,
+				3801D5CCE9D2261DD33BE720 /* NDIBridge.m */,
+				D5BA288BF59254A4CB4103D1 /* NDIBridge.h */,
+				6F363CB5BF46338C1659EF90 /* AnnexB.h */,
+				7EC178162147FFE780A8C4E1 /* OpenTripleCam-Bridging-Header.h */,
+				FE8A98975CAC9719E71B23A8 /* Info.plist */,
+				4B6A5E23035F0E8FACFE7050 /* AppIcon60x60@2x.png */,
+				553A69E94C5AFAB593D95869 /* AppIcon60x60@3x.png */,
+				CDC8C20D680ABF14F0464D3E /* AppIcon76x76@2x~ipad.png */,
+				6C4E5F5739C3F0E0146E2609 /* AppIcon83.5x83.5@2x~ipad.png */,
+			);
+			path = OpenTripleCam;
+			sourceTree = "<group>";
+		};
+		B271E650CD34F78DB364D045 = {
+			isa = PBXGroup;
+			children = (
+				308D6C549F716319CDAE298B /* README.md */,
+				31607F19A18F886E041A0A22 /* OpenTripleCam */,
+				D9A203CA63C6003690AE0B99 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D9A203CA63C6003690AE0B99 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				527F1F5D8F0C939C7243AEBF /* OpenTripleCam HX.app */,
+				412B58FC86703BB70343A165 /* OpenTripleCam Full.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44D3DB8979AD26F08B807BFC /* OpenTripleCam HX */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE7B4774975FD889DAD69E31 /* Build configuration list for PBXNativeTarget "OpenTripleCam HX" */;
+			buildPhases = (
+				359D335B63098855F992EBAD /* Sources */,
+				C4C2E1DB95196FE8F15CE814 /* Frameworks */,
+				16D4B08C89A48C63CD616732 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "OpenTripleCam HX";
+			productName = "OpenTripleCam HX";
+			productReference = 527F1F5D8F0C939C7243AEBF /* OpenTripleCam HX.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CD250AD53CC09F5B3283012C /* OpenTripleCam Full */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E681C36779F1825F1AA51D5 /* Build configuration list for PBXNativeTarget "OpenTripleCam Full" */;
+			buildPhases = (
+				DE4FBE1BB95889A90EF765EB /* Sources */,
+				603F00DDE427D66E85A6E2B5 /* Frameworks */,
+				F25384D09396BF0C3BDDD988 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "OpenTripleCam Full";
+			productName = "OpenTripleCam Full";
+			productReference = 412B58FC86703BB70343A165 /* OpenTripleCam Full.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A5E9CAD04A8DDC330F2A2BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = FA8AA6AD975B4D973744C783 /* Build configuration list for PBXProject "OpenTripleCam" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B271E650CD34F78DB364D045;
+			productRefGroup = D9A203CA63C6003690AE0B99 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44D3DB8979AD26F08B807BFC /* OpenTripleCam HX */,
+				CD250AD53CC09F5B3283012C /* OpenTripleCam Full */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		16D4B08C89A48C63CD616732 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D264B0D83B7C3F6E93BA3CB /* AppIcon60x60@2x.png in Resources */,
+				67D9F850EC9B93CAFE809D50 /* AppIcon60x60@3x.png in Resources */,
+				75E8ABB31AC35C5CEE4B80BB /* AppIcon76x76@2x~ipad.png in Resources */,
+				B32E6AB3EB5A1C52C074C466 /* AppIcon83.5x83.5@2x~ipad.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F25384D09396BF0C3BDDD988 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8203F1CA47BBF642A462FD98 /* AppIcon60x60@2x.png in Resources */,
+				C9B059AB96B16431ED634DDC /* AppIcon60x60@3x.png in Resources */,
+				0F306A38FA38901479A46D8F /* AppIcon76x76@2x~ipad.png in Resources */,
+				F65869EEAB382CEB6614FDE4 /* AppIcon83.5x83.5@2x~ipad.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		359D335B63098855F992EBAD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				157F41FC22457F9A55459A35 /* OpenTripleCamApp.swift in Sources */,
+				0F5FC4130D7CE4FB3C333841 /* ContentView.swift in Sources */,
+				58BC01126E0F2E2E99B421BF /* SettingsView.swift in Sources */,
+				BC98D456651B1C3242B745B4 /* AppModel.swift in Sources */,
+				A5A8F4307FE05DE640BC0592 /* LockController.swift in Sources */,
+				47F7BEAA628C0DA6C575E2FE /* CaptureEngine.swift in Sources */,
+				78C4D48F065534F957564501 /* StreamChannel.swift in Sources */,
+				D17BFC11A1AA6FA00B15748E /* Settings.swift in Sources */,
+				0BB3A8E59F9FB849FF085EC9 /* NDIBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE4FBE1BB95889A90EF765EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F5603843ECEB46AF65A637E /* OpenTripleCamApp.swift in Sources */,
+				56FFC0C2E3DB70BB4585CA27 /* ContentView.swift in Sources */,
+				203DE0CA2C75993C720844B2 /* SettingsView.swift in Sources */,
+				E9FC58B0E5E5C7A11E6978AC /* AppModel.swift in Sources */,
+				C47F4D57834FD651286D3B0A /* LockController.swift in Sources */,
+				BEFFD33BC76C0411CEC80619 /* CaptureEngine.swift in Sources */,
+				AD777942954FD1AE4314985D /* StreamChannel.swift in Sources */,
+				3A0C0757D9D43C858D8CE4DD /* Settings.swift in Sources */,
+				59803E5A80BB40FA2FDABA61 /* NDIBridge.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5A590E38DB7393284ECB9EB3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"NDI_HX=0",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/include\"",
+				);
+				INFOPLIST_FILE = OpenTripleCam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/lib/iOS\"",
+				);
+				MARKETING_VERSION = 0.1;
+				NDI_SDK = "/Library/NDI SDK for Apple";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lndi_ios",
+					"-lc++",
+					"-lresolv",
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					Foundation,
+					"-framework",
+					LocalAuthentication,
+					"-framework",
+					Metal,
+					"-framework",
+					Network,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-framework",
+					UIKit,
+					"-framework",
+					VideoToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.opentriplecam.app;
+				PRODUCT_MODULE_NAME = OpenTripleCam;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_PNG_TEXT = NO;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "OpenTripleCam/OpenTripleCam-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6CB303BF9A79776FC1FB8D88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7281F07811AA53F4FA17D9D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"NDI_HX=1",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/include\"",
+				);
+				INFOPLIST_FILE = OpenTripleCam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/lib/iOS\"",
+				);
+				MARKETING_VERSION = 0.1;
+				NDI_SDK = "/Library/NDI Advanced SDK for Apple";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lndi_advanced_ios",
+					"-lc++",
+					"-lresolv",
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					Foundation,
+					"-framework",
+					LocalAuthentication,
+					"-framework",
+					Metal,
+					"-framework",
+					Network,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-framework",
+					UIKit,
+					"-framework",
+					VideoToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.opentriplecam.app;
+				PRODUCT_MODULE_NAME = OpenTripleCam;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_PNG_TEXT = NO;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "OpenTripleCam/OpenTripleCam-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AFE448C65EB7F111F6475BAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_PREVIEWS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D064F9AEC84E333BF9121EB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"NDI_HX=1",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/include\"",
+				);
+				INFOPLIST_FILE = OpenTripleCam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/lib/iOS\"",
+				);
+				MARKETING_VERSION = 0.1;
+				NDI_SDK = "/Library/NDI Advanced SDK for Apple";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lndi_advanced_ios",
+					"-lc++",
+					"-lresolv",
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					Foundation,
+					"-framework",
+					LocalAuthentication,
+					"-framework",
+					Metal,
+					"-framework",
+					Network,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-framework",
+					UIKit,
+					"-framework",
+					VideoToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.opentriplecam.app;
+				PRODUCT_MODULE_NAME = OpenTripleCam;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_PNG_TEXT = NO;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "OpenTripleCam/OpenTripleCam-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA28B8586969D992094E2C41 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"NDI_HX=0",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/include\"",
+				);
+				INFOPLIST_FILE = OpenTripleCam/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(NDI_SDK)/lib/iOS\"",
+				);
+				MARKETING_VERSION = 0.1;
+				NDI_SDK = "/Library/NDI SDK for Apple";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lndi_ios",
+					"-lc++",
+					"-lresolv",
+					"-framework",
+					Accelerate,
+					"-framework",
+					AudioToolbox,
+					"-framework",
+					AVFoundation,
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreMedia,
+					"-framework",
+					CoreVideo,
+					"-framework",
+					Foundation,
+					"-framework",
+					LocalAuthentication,
+					"-framework",
+					Metal,
+					"-framework",
+					Network,
+					"-framework",
+					Security,
+					"-framework",
+					SystemConfiguration,
+					"-framework",
+					UIKit,
+					"-framework",
+					VideoToolbox,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.opentriplecam.app;
+				PRODUCT_MODULE_NAME = OpenTripleCam;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_PNG_TEXT = NO;
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "OpenTripleCam/OpenTripleCam-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E681C36779F1825F1AA51D5 /* Build configuration list for PBXNativeTarget "OpenTripleCam Full" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA28B8586969D992094E2C41 /* Debug */,
+				5A590E38DB7393284ECB9EB3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA8AA6AD975B4D973744C783 /* Build configuration list for PBXProject "OpenTripleCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CB303BF9A79776FC1FB8D88 /* Debug */,
+				AFE448C65EB7F111F6475BAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE7B4774975FD889DAD69E31 /* Build configuration list for PBXNativeTarget "OpenTripleCam HX" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7281F07811AA53F4FA17D9D7 /* Debug */,
+				D064F9AEC84E333BF9121EB4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A5E9CAD04A8DDC330F2A2BF /* Project object */;
+}
